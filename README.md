@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AirGuard AI (SQL-backed)
 
 An industrial air-hazard predictor. The training database (emission readings
@@ -59,3 +60,7 @@ The "Dynamic settings" card on the page lets you edit, per deployment:
 
 These are saved to the `config` table via `POST /api/config` and immediately
 affect every prediction — no code changes needed to retune the model.
+=======
+# updated_air_quality_prediction
+new updated to the parent website
+>>>>>>> 33f9fc638604d3cdda07abf4854e6c16b420ffed
